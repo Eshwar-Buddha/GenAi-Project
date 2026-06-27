@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ActionForge AI | Input</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <nav class="topbar">
+            <a class="brand" href="/">ActionForge AI</a>
+            <div class="nav-links">
+                <a href="/">Landing</a>
+                <a class="active" href="/input">Input</a>
+                <a href="/output">Output</a>
+                <button type="button" class="icon-button" onclick="toggleTheme()" aria-label="Toggle theme">Theme</button>
+            </div>
+        </nav>
+
+        <section class="workspace">
+            <aside class="memory-panel">
+                <h2>Memory</h2>
+                <ul id="memoryList"></ul>
+            </aside>
+
+            <section class="input-panel">
+                <div class="section-heading">
+                    <p>Input page</p>
+                    <h1>Paste meeting notes or instructions</h1>
+                </div>
+
+                <div class="input-area">
+                    <textarea id="notes" placeholder="Example: Rahul will prepare the report by Friday. Priya will send the client email."></textarea>
+                    <button type="button" onclick="generate()">Generate Output</button>
+                </div>
+
+                <section class="output-display" aria-live="polite">
+                    <div class="output-header">
+                        <h2>Output display</h2>
+                        <a href="/output">Open output page</a>
+                    </div>
+                    <div id="outputBox" class="output-box empty">Your generated result will appear here.</div>
+                </section>
+            </section>
+        </section>
+    </main>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

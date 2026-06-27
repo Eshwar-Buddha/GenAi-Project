@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ActionForge AI | Output</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <nav class="topbar">
+            <a class="brand" href="/">ActionForge AI</a>
+            <div class="nav-links">
+                <a href="/">Landing</a>
+                <a href="/input">Input</a>
+                <a class="active" href="/output">Output</a>
+                <button type="button" class="icon-button" onclick="toggleTheme()" aria-label="Toggle theme">Theme</button>
+            </div>
+        </nav>
+
+        <section class="page-section">
+            <div class="section-heading">
+                <p>Output display</p>
+                <h1>Latest generated action plan</h1>
+            </div>
+
+            {% if result %}
+                <div class="output-box">{{ result }}</div>
+            {% else %}
+                <div class="output-box empty">No output yet. Go to the input page and generate a response.</div>
+            {% endif %}
+
+            <div class="actions-row">
+                <a class="button-link" href="/input">Back to input</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
